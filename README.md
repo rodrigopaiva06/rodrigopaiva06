@@ -1,4 +1,4 @@
-# Olá, eu sou o Rodrigo 👋
+# Olá, eu sou o Rodrigo 
 
 Sou estudante do 4º período de Ciência da Computação na CESAR School, em Recife. Gosto de construir coisas que funcionem e sejam úteis para quem usa.
 
