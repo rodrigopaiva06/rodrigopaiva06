@@ -20,7 +20,7 @@ Sou estudante do 4º período de Ciência da Computação na CESAR School, em Re
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
 | [AC Bolsa](https://github.com/Pedro-Coutinho2612/ac-bolsa) | Sistema de controle de investimentos com arquitetura em camadas, validações de regras de negócio e testes unitários (em grupo) | Java, JUnit 5 |
-| [CashPilot](https://github.com/DecoBorgess/FDS-2025.2) | Plataforma de controle financeiro, com registro de transações de entrada e saída de dinheiro (em grupo) | Python |
+| [CashPilot](https://github.com/DecoBorgess/FDS-2025.2) | Plataforma de controle financeiro, com registro de transações de entrada e saída de dinheiro (em grupo) | Python, HTML, CSS |
 | [Atividade Continuada POO](https://github.com/rodrigopaiva06/AtividadeContinuadaPOO) | Atividade da disciplina de POO, aplicando encapsulamento e testes na construção das classes do AC Bolsa (em dupla) | Java |
 | [Subset Sum](https://github.com/rodrigopaiva06/subset-sum-projeto-teoria) | Implementação e análise de complexidade do problema Subset Sum, comparando força bruta e programação dinâmica | Python |
 | [Atlantis Dash](https://github.com/marialuisadmuniz/Atlantis-Dash) | Jogo arcade 2D com 4 níveis, usando structs, listas encadeadas, ponteiros e alocação dinâmica de memória (em grupo) | C, Raylib |
